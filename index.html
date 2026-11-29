@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سياسة الخصوصية · ميدا · Meda Privacy Policy</title>
+<meta name="description" content="سياسة الخصوصية لتطبيق ميدا · Meda privacy policy">
+<style>
+  :root {
+    --bg: #EEF0F6;
+    --card: #FFFFFF;
+    --text: #1E2233;
+    --muted: #5E6478;
+    --accent: #5B5FD6;
+    --line: rgba(30, 34, 51, .12);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0F111A;
+      --card: #1D2030;
+      --text: #E6E8F2;
+      --muted: #A6ABC2;
+      --accent: #8C8FFF;
+      --line: rgba(230, 232, 242, .14);
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.75 -apple-system, BlinkMacSystemFont, "Segoe UI", Tahoma, Arial, sans-serif;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 24px 16px 40px; }
+  header { margin-bottom: 16px; }
+  h1 { font-size: 26px; line-height: 1.3; margin: 0 0 6px; }
+  .meta { color: var(--muted); font-size: 14px; margin: 0; }
+  nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0; }
+  nav a {
+    padding: 6px 14px; border-radius: 999px; background: var(--card);
+    color: var(--accent); text-decoration: none; font-weight: 600; font-size: 14px;
+  }
+  nav a[aria-current="true"] { background: var(--accent); color: var(--card); }
+  section.card {
+    background: var(--card); border-radius: 28px; padding: 16px 20px; margin: 12px 0;
+  }
+  h2 { font-size: 18px; margin: 4px 0 6px; color: var(--accent); }
+  p, li { margin: 6px 0; }
+  ul { padding-inline-start: 22px; margin: 6px 0; }
+  a { color: var(--accent); }
+  .note { color: var(--muted); font-size: 14px; }
+  footer { color: var(--muted); font-size: 14px; text-align: center; margin-top: 28px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1 id="title"></h1>
+    <p class="meta" id="meta"></p>
+  </header>
+  <nav id="langs"></nav>
+  <div id="content"></div>
+  <p class="note" id="note"></p>
+  <footer>© ahmed bader</footer>
+</main>
+<noscript><p style="text-align:center">Meda collects no personal data. Files and settings stay on your device. Contact: ahmed.bader.pr@gmail.com</p></noscript>
+<script>
+const APPLE = 'https://www.apple.com/legal/privacy/';
+const GOOGLE = 'https://policies.google.com/privacy';
+const MAIL = 'ahmed.bader.pr@gmail.com';
+const a = (href, text) => `<a href="${href}" rel="noopener">${text}</a>`;
+const mail = `<a href="mailto:${MAIL}">${MAIL}</a>`;
+
+// Each language: [heading, body HTML] per section, in the same order.
+const L = {
+  ar: { name: 'العربية', dir: 'rtl', title: 'سياسة الخصوصية', meta: 'تطبيق «ميدا» · آخر تحديث: ٢٩ نوفمبر ٢٠٢٦', s: [
+    ['باختصار', '<p>ميدا مشغّل ومكتبة لملفات الفيديو والصوت على جهازك. لا يطلب إنشاء حساب، ولا يعرض إعلانات، ولا يستخدم أدوات تحليل أو تتبّع. ملفاتك وإعداداتك تبقى على جهازك ولا تُرسل إلى المطوّر.</p>'],
+    ['الوصول إلى ملفاتك', '<p>يطلب التطبيق إذن الوصول إلى الفيديو والصوت (ومكتبة الصور في iPhone) ليعرض ملفاتك وينظّمها ويشغّلها. تُقرأ الملفات على جهازك فقط. التعديل والتحويل (القص، حذف جزء، الكتم، تغيير الصيغة) يتم على جهازك، وتُحفظ الملفات الجديدة في مجلد «ميدا» على جهازك. يمكنك رفض الإذن أو إلغاؤه من إعدادات جهازك.</p><p>في Android يمكنك اختياريًا منح صلاحية «إدارة الوسائط» حتى يُحذف الملف الذي تختار حذفه دون نافذة تأكيد النظام كل مرة. لا يحذف التطبيق شيئًا إلا بطلبك.</p>'],
+    ['البيانات المحفوظة على جهازك', '<p>يحفظ التطبيق على جهازك فقط: إعداداتك (اللغة والمظهر وشكل العرض)، ومجلداتك، وآخر موضع وصلت إليه في كل ملف، والملفات التي فتحتها مؤخرًا، والصور المصغّرة للملفات. لا تغادر هذه البيانات جهازك، وتُحذف بحذف التطبيق.</p>'],
+    ['الشبكة والأجهزة الأخرى', `<ul><li><strong>البث إلى التلفاز:</strong> عند اختيارك Chromecast أو AirPlay يبحث التطبيق عن الأجهزة في شبكتك المحلية، ويُرسل الفيديو الذي تختاره إلى الجهاز الذي تحدده فقط.</li><li><strong>المشاركة:</strong> عند ضغطك «مشاركة» يُفتح شريط المشاركة في نظامك، ويصل الملف أو النص إلى التطبيق الذي تختاره فقط.</li><li><strong>روابط المتاجر:</strong> في «تطبيقاتنا» تُفتح صفحات App Store أو Google Play عند ضغطك عليها، وتخضع لسياسات ${a(APPLE, 'Apple')} و${a(GOOGLE, 'Google')}.</li></ul><p>غير ذلك يعمل التطبيق دون إنترنت.</p>`],
+    ['أذونات أخرى', '<p>في Android قد يطلب التطبيق إذن تعديل إعدادات النظام ليتحكم في سطوع الشاشة أثناء مشاهدة الفيديو فقط، ويعرض إشعار التشغيل أثناء الاستماع للصوت في الخلفية.</p>'],
+    ['الأطفال', '<p>التطبيق غير موجّه للأطفال دون ١٣ عامًا، ولا يجمع المطوّر أي بيانات شخصية من أي مستخدم.</p>'],
+    ['التغييرات والتواصل', `<p>إذا تغيّرت هذه السياسة سيُحدَّث تاريخها أعلى هذه الصفحة. لأي سؤال: ${mail}</p>`],
+  ]},
+  en: { name: 'English', dir: 'ltr', title: 'Privacy Policy', meta: '“Meda” app · Last updated: 29 November 2026', s: [
+    ['In short', '<p>Meda is a player and library for the video and audio files on your device. It needs no account, shows no ads, and uses no analytics or tracking tools. Your files and settings stay on your device and are never sent to the developer.</p>'],
+    ['Access to your files', '<p>The app asks for access to video and audio (and the photo library on iPhone) to show, organise and play your files. Files are read on your device only. Editing and converting (cut, delete part, mute, change format) happen on your device, and new files are saved to the “Meda” folder on your device. You can decline the permission or remove it in your device settings.</p><p>On Android you can optionally grant “Manage media” so a file you choose to delete is removed without the system’s confirmation each time. The app never deletes anything unless you ask it to.</p>'],
+    ['Data stored on your device', '<p>The app stores only on your device: your settings (language, theme and layout), your folders, where you stopped in each file, the files you opened recently, and file thumbnails. This data never leaves your device and is removed when you uninstall the app.</p>'],
+    ['Network and other devices', `<ul><li><strong>Casting to a TV:</strong> when you choose Chromecast or AirPlay, the app looks for devices on your local network and sends the video you pick only to the device you select.</li><li><strong>Sharing:</strong> tapping “Share” opens your system’s share sheet, and the file or text goes only to the app you choose.</li><li><strong>Store links:</strong> in “Our apps”, App Store or Google Play pages open when you tap them, under the ${a(APPLE, 'Apple')} and ${a(GOOGLE, 'Google')} privacy policies.</li></ul><p>Otherwise the app works offline.</p>`],
+    ['Other permissions', '<p>On Android the app may ask to modify system settings only to control screen brightness while you watch a video, and it shows a playback notification while audio plays in the background.</p>'],
+    ['Children', '<p>The app is not directed at children under 13, and the developer collects no personal data from anyone.</p>'],
+    ['Changes and contact', `<p>If this policy changes, the date at the top of this page will be updated. Questions: ${mail}</p>`],
+  ]},
+  zh: { name: '中文', dir: 'ltr', title: '隐私政策', meta: '“Meda”应用 · 最后更新：2026年11月29日', note: '本译文仅供参考，如有差异，以英文版本为准。', s: [
+    ['概要', '<p>Meda 是用于播放和管理您设备上视频与音频文件的应用。无需注册账号，不显示广告，也不使用任何分析或跟踪工具。您的文件和设置保留在您的设备上，绝不会发送给开发者。</p>'],
+    ['访问您的文件', '<p>应用会请求访问视频和音频（在 iPhone 上为照片图库）的权限，以便显示、整理和播放您的文件。文件仅在您的设备上读取。编辑与转换（剪切、删除片段、静音、更改格式）均在设备上完成，新文件保存在您设备上的“Meda”文件夹中。您可以拒绝该权限，或在设备设置中撤销。</p><p>在 Android 上，您可以选择授予“管理媒体”权限，这样删除您选定的文件时就不会每次都弹出系统确认。未经您的要求，应用绝不会删除任何内容。</p>'],
+    ['存储在您设备上的数据', '<p>应用仅在您的设备上保存：您的设置（语言、外观和布局）、您的文件夹、每个文件的播放位置、最近打开的文件以及文件缩略图。这些数据不会离开您的设备，卸载应用即会删除。</p>'],
+    ['网络与其他设备', `<ul><li><strong>投屏到电视：</strong>当您选择 Chromecast 或 AirPlay 时，应用会在本地网络中查找设备，并仅将您选择的视频发送到您指定的设备。</li><li><strong>分享：</strong>点按“分享”会打开系统的分享面板，文件或文本只会发送到您选择的应用。</li><li><strong>商店链接：</strong>在“我们的应用”中，点按后会打开 App Store 或 Google Play 页面，适用 ${a(APPLE, 'Apple')} 和 ${a(GOOGLE, 'Google')} 的隐私政策。</li></ul><p>除此之外，应用可离线使用。</p>`],
+    ['其他权限', '<p>在 Android 上，应用可能会请求修改系统设置的权限，仅用于观看视频时调节屏幕亮度；在后台播放音频时会显示播放通知。</p>'],
+    ['儿童', '<p>本应用不面向 13 岁以下儿童，开发者不会收集任何用户的个人数据。</p>'],
+    ['变更与联系', `<p>如本政策有变更，将更新本页顶部的日期。如有疑问：${mail}</p>`],
+  ]},
+  hi: { name: 'हिन्दी', dir: 'ltr', title: 'गोपनीयता नीति', meta: '“Meda” ऐप · अंतिम अपडेट: 29 नवंबर 2026', note: 'यह अनुवाद केवल सुविधा के लिए है; किसी अंतर की स्थिति में अंग्रेज़ी संस्करण मान्य होगा।', s: [
+    ['संक्षेप में', '<p>Meda आपके डिवाइस की वीडियो और ऑडियो फ़ाइलों के लिए प्लेयर और लाइब्रेरी है। इसमें खाता नहीं चाहिए, कोई विज्ञापन नहीं है, और कोई एनालिटिक्स या ट्रैकिंग टूल इस्तेमाल नहीं होता। आपकी फ़ाइलें और सेटिंग्स आपके डिवाइस पर ही रहती हैं और डेवलपर को कभी नहीं भेजी जातीं।</p>'],
+    ['आपकी फ़ाइलों तक पहुँच', '<p>ऐप आपकी फ़ाइलें दिखाने, व्यवस्थित करने और चलाने के लिए वीडियो और ऑडियो (iPhone पर फ़ोटो लाइब्रेरी) तक पहुँच की अनुमति माँगता है। फ़ाइलें केवल आपके डिवाइस पर पढ़ी जाती हैं। संपादन और रूपांतरण (काटना, हिस्सा हटाना, म्यूट, फ़ॉर्मेट बदलना) आपके डिवाइस पर ही होते हैं, और नई फ़ाइलें आपके डिवाइस के “Meda” फ़ोल्डर में सहेजी जाती हैं। आप अनुमति अस्वीकार कर सकते हैं या डिवाइस सेटिंग्स में हटा सकते हैं।</p><p>Android पर आप चाहें तो “मीडिया प्रबंधित करें” की अनुमति दे सकते हैं, ताकि आपके चुने हुए फ़ाइल को हटाते समय हर बार सिस्टम पुष्टि न माँगे। ऐप आपके कहे बिना कभी कुछ नहीं हटाता।</p>'],
+    ['आपके डिवाइस पर सहेजा गया डेटा', '<p>ऐप केवल आपके डिवाइस पर सहेजता है: आपकी सेटिंग्स (भाषा, थीम और लेआउट), आपके फ़ोल्डर, हर फ़ाइल में आप कहाँ रुके थे, हाल में खोली गई फ़ाइलें, और फ़ाइलों के थंबनेल। यह डेटा आपके डिवाइस से बाहर नहीं जाता और ऐप हटाने पर मिट जाता है।</p>'],
+    ['नेटवर्क और अन्य डिवाइस', `<ul><li><strong>टीवी पर कास्ट:</strong> Chromecast या AirPlay चुनने पर ऐप आपके लोकल नेटवर्क में डिवाइस ढूँढता है और आपका चुना वीडियो केवल आपके चुने डिवाइस पर भेजता है।</li><li><strong>शेयर:</strong> “शेयर” दबाने पर आपके सिस्टम की शेयर शीट खुलती है, और फ़ाइल या टेक्स्ट केवल आपके चुने ऐप तक जाता है।</li><li><strong>स्टोर लिंक:</strong> “हमारे ऐप” में टैप करने पर App Store या Google Play के पेज खुलते हैं, जिन पर ${a(APPLE, 'Apple')} और ${a(GOOGLE, 'Google')} की गोपनीयता नीतियाँ लागू होती हैं।</li></ul><p>इसके अलावा ऐप ऑफ़लाइन काम करता है।</p>`],
+    ['अन्य अनुमतियाँ', '<p>Android पर ऐप केवल वीडियो देखते समय स्क्रीन की चमक नियंत्रित करने के लिए सिस्टम सेटिंग्स बदलने की अनुमति माँग सकता है, और बैकग्राउंड में ऑडियो चलने पर प्लेबैक सूचना दिखाता है।</p>'],
+    ['बच्चे', '<p>यह ऐप 13 वर्ष से कम उम्र के बच्चों के लिए नहीं है, और डेवलपर किसी भी उपयोगकर्ता का निजी डेटा एकत्र नहीं करता।</p>'],
+    ['बदलाव और संपर्क', `<p>यदि यह नीति बदलती है, तो इस पेज के ऊपर की तारीख अपडेट की जाएगी। किसी प्रश्न के लिए: ${mail}</p>`],
+  ]},
+  es: { name: 'Español', dir: 'ltr', title: 'Política de privacidad', meta: 'App «Meda» · Última actualización: 29 de noviembre de 2026', note: 'Esta traducción es solo de referencia; en caso de diferencia, prevalece la versión en inglés.', s: [
+    ['En resumen', '<p>Meda es un reproductor y una biblioteca para los archivos de video y audio de tu dispositivo. No requiere cuenta, no muestra anuncios y no usa herramientas de análisis ni de seguimiento. Tus archivos y ajustes se quedan en tu dispositivo y nunca se envían al desarrollador.</p>'],
+    ['Acceso a tus archivos', '<p>La app pide acceso a video y audio (y a la fototeca en iPhone) para mostrar, organizar y reproducir tus archivos. Los archivos se leen solo en tu dispositivo. Editar y convertir (cortar, eliminar una parte, silenciar, cambiar el formato) se hace en tu dispositivo, y los archivos nuevos se guardan en la carpeta «Meda» de tu dispositivo. Puedes rechazar el permiso o quitarlo en los ajustes del dispositivo.</p><p>En Android puedes conceder, si quieres, «Administrar contenido multimedia» para que un archivo que decidas eliminar se borre sin la confirmación del sistema cada vez. La app nunca elimina nada si no se lo pides.</p>'],
+    ['Datos guardados en tu dispositivo', '<p>La app guarda solo en tu dispositivo: tus ajustes (idioma, tema y diseño), tus carpetas, dónde te quedaste en cada archivo, los archivos que abriste recientemente y las miniaturas. Estos datos nunca salen de tu dispositivo y se borran al desinstalar la app.</p>'],
+    ['Red y otros dispositivos', `<ul><li><strong>Transmitir a un televisor:</strong> al elegir Chromecast o AirPlay, la app busca dispositivos en tu red local y envía el video que eliges solo al dispositivo que seleccionas.</li><li><strong>Compartir:</strong> al tocar «Compartir» se abre la hoja de compartir del sistema, y el archivo o texto llega solo a la app que eliges.</li><li><strong>Enlaces a tiendas:</strong> en «Nuestras apps», las páginas de App Store o Google Play se abren al tocarlas y se rigen por las políticas de privacidad de ${a(APPLE, 'Apple')} y ${a(GOOGLE, 'Google')}.</li></ul><p>Por lo demás, la app funciona sin conexión.</p>`],
+    ['Otros permisos', '<p>En Android la app puede pedir permiso para modificar los ajustes del sistema solo para controlar el brillo de la pantalla mientras ves un video, y muestra una notificación de reproducción cuando el audio suena en segundo plano.</p>'],
+    ['Menores', '<p>La app no está dirigida a menores de 13 años, y el desarrollador no recopila datos personales de nadie.</p>'],
+    ['Cambios y contacto', `<p>Si esta política cambia, se actualizará la fecha al principio de esta página. Consultas: ${mail}</p>`],
+  ]},
+  fr: { name: 'Français', dir: 'ltr', title: 'Politique de confidentialité', meta: 'Application « Meda » · Dernière mise à jour : 29 novembre 2026', note: 'Cette traduction est fournie à titre indicatif ; en cas de différence, la version anglaise prévaut.', s: [
+    ['En bref', '<p>Meda est un lecteur et une bibliothèque pour les fichiers vidéo et audio de votre appareil. Aucun compte n’est nécessaire, aucune publicité n’est affichée et aucun outil d’analyse ou de suivi n’est utilisé. Vos fichiers et réglages restent sur votre appareil et ne sont jamais envoyés au développeur.</p>'],
+    ['Accès à vos fichiers', '<p>L’application demande l’accès aux vidéos et à l’audio (et à la photothèque sur iPhone) pour afficher, organiser et lire vos fichiers. Les fichiers sont lus uniquement sur votre appareil. Les modifications et conversions (couper, supprimer une partie, couper le son, changer de format) se font sur votre appareil, et les nouveaux fichiers sont enregistrés dans le dossier « Meda » de votre appareil. Vous pouvez refuser l’autorisation ou la retirer dans les réglages de l’appareil.</p><p>Sur Android, vous pouvez, si vous le souhaitez, accorder « Gérer les médias » afin qu’un fichier que vous choisissez de supprimer soit effacé sans confirmation du système à chaque fois. L’application ne supprime jamais rien sans votre demande.</p>'],
+    ['Données enregistrées sur votre appareil', '<p>L’application enregistre uniquement sur votre appareil : vos réglages (langue, thème et affichage), vos dossiers, l’endroit où vous vous êtes arrêté dans chaque fichier, les fichiers ouverts récemment et les miniatures. Ces données ne quittent jamais votre appareil et sont supprimées avec l’application.</p>'],
+    ['Réseau et autres appareils', `<ul><li><strong>Diffusion vers un téléviseur :</strong> lorsque vous choisissez Chromecast ou AirPlay, l’application recherche des appareils sur votre réseau local et n’envoie la vidéo choisie qu’à l’appareil sélectionné.</li><li><strong>Partage :</strong> appuyer sur « Partager » ouvre la feuille de partage du système, et le fichier ou le texte ne va qu’à l’application choisie.</li><li><strong>Liens vers les boutiques :</strong> dans « Nos applications », les pages App Store ou Google Play s’ouvrent lorsque vous appuyez dessus, selon les politiques de confidentialité d’${a(APPLE, 'Apple')} et de ${a(GOOGLE, 'Google')}.</li></ul><p>Pour le reste, l’application fonctionne hors ligne.</p>`],
+    ['Autres autorisations', '<p>Sur Android, l’application peut demander à modifier les paramètres système uniquement pour régler la luminosité de l’écran pendant une vidéo, et elle affiche une notification de lecture lorsque l’audio est lu en arrière-plan.</p>'],
+    ['Enfants', '<p>L’application ne s’adresse pas aux enfants de moins de 13 ans, et le développeur ne collecte aucune donnée personnelle.</p>'],
+    ['Modifications et contact', `<p>Si cette politique change, la date en haut de cette page sera mise à jour. Questions : ${mail}</p>`],
+  ]},
+  pt: { name: 'Português', dir: 'ltr', title: 'Política de privacidade', meta: 'App “Meda” · Última atualização: 29 de novembro de 2026', note: 'Esta tradução é apenas para referência; em caso de diferença, prevalece a versão em inglês.', s: [
+    ['Em resumo', '<p>O Meda é um reprodutor e uma biblioteca para os arquivos de vídeo e áudio do seu dispositivo. Não precisa de conta, não mostra anúncios e não usa ferramentas de análise ou rastreamento. Seus arquivos e configurações ficam no seu dispositivo e nunca são enviados ao desenvolvedor.</p>'],
+    ['Acesso aos seus arquivos', '<p>O app pede acesso a vídeo e áudio (e à fototeca no iPhone) para mostrar, organizar e reproduzir seus arquivos. Os arquivos são lidos apenas no seu dispositivo. Edição e conversão (cortar, excluir parte, silenciar, mudar o formato) acontecem no seu dispositivo, e os novos arquivos são salvos na pasta “Meda” do seu dispositivo. Você pode recusar a permissão ou removê-la nas configurações do dispositivo.</p><p>No Android você pode, se quiser, conceder “Gerenciar mídia” para que um arquivo que você escolher excluir seja apagado sem a confirmação do sistema toda vez. O app nunca exclui nada sem o seu pedido.</p>'],
+    ['Dados salvos no seu dispositivo', '<p>O app salva apenas no seu dispositivo: suas configurações (idioma, tema e layout), suas pastas, onde você parou em cada arquivo, os arquivos abertos recentemente e as miniaturas. Esses dados nunca saem do seu dispositivo e são removidos ao desinstalar o app.</p>'],
+    ['Rede e outros dispositivos', `<ul><li><strong>Transmitir para a TV:</strong> ao escolher Chromecast ou AirPlay, o app procura dispositivos na sua rede local e envia o vídeo escolhido apenas ao dispositivo selecionado.</li><li><strong>Compartilhar:</strong> tocar em “Compartilhar” abre a folha de compartilhamento do sistema, e o arquivo ou texto vai apenas para o app que você escolher.</li><li><strong>Links das lojas:</strong> em “Nossos apps”, as páginas da App Store ou do Google Play abrem quando você toca nelas, sob as políticas de privacidade da ${a(APPLE, 'Apple')} e do ${a(GOOGLE, 'Google')}.</li></ul><p>Fora isso, o app funciona offline.</p>`],
+    ['Outras permissões', '<p>No Android o app pode pedir para modificar as configurações do sistema apenas para controlar o brilho da tela enquanto você assiste a um vídeo, e mostra uma notificação de reprodução quando o áudio toca em segundo plano.</p>'],
+    ['Crianças', '<p>O app não é direcionado a crianças menores de 13 anos, e o desenvolvedor não coleta dados pessoais de ninguém.</p>'],
+    ['Alterações e contato', `<p>Se esta política mudar, a data no topo desta página será atualizada. Dúvidas: ${mail}</p>`],
+  ]},
+  ru: { name: 'Русский', dir: 'ltr', title: 'Политика конфиденциальности', meta: 'Приложение «Meda» · Последнее обновление: 29 ноября 2026 г.', note: 'Перевод приведён для удобства; при расхождениях действует английская версия.', s: [
+    ['Кратко', '<p>Meda — плеер и библиотека для видео- и аудиофайлов на вашем устройстве. Приложению не нужна учётная запись, оно не показывает рекламу и не использует инструменты аналитики или отслеживания. Ваши файлы и настройки остаются на устройстве и никогда не отправляются разработчику.</p>'],
+    ['Доступ к файлам', '<p>Приложение запрашивает доступ к видео и аудио (и к медиатеке на iPhone), чтобы показывать, упорядочивать и воспроизводить ваши файлы. Файлы читаются только на вашем устройстве. Редактирование и конвертация (обрезка, удаление части, отключение звука, смена формата) выполняются на устройстве, а новые файлы сохраняются в папку «Meda» на устройстве. Вы можете отказать в доступе или отозвать его в настройках устройства.</p><p>На Android вы можете по желанию разрешить «Управление медиа», чтобы выбранный вами файл удалялся без подтверждения системы каждый раз. Приложение ничего не удаляет без вашего запроса.</p>'],
+    ['Данные на вашем устройстве', '<p>Приложение хранит только на вашем устройстве: настройки (язык, тема и вид), ваши папки, место остановки в каждом файле, недавно открытые файлы и миниатюры. Эти данные не покидают устройство и удаляются вместе с приложением.</p>'],
+    ['Сеть и другие устройства', `<ul><li><strong>Трансляция на телевизор:</strong> при выборе Chromecast или AirPlay приложение ищет устройства в вашей локальной сети и отправляет выбранное видео только на указанное вами устройство.</li><li><strong>Поделиться:</strong> кнопка «Поделиться» открывает системное меню, и файл или текст попадает только в выбранное вами приложение.</li><li><strong>Ссылки на магазины:</strong> в разделе «Наши приложения» страницы App Store или Google Play открываются по нажатию и подпадают под политики конфиденциальности ${a(APPLE, 'Apple')} и ${a(GOOGLE, 'Google')}.</li></ul><p>В остальном приложение работает без интернета.</p>`],
+    ['Другие разрешения', '<p>На Android приложение может запросить изменение системных настроек только для управления яркостью экрана во время просмотра видео и показывает уведомление о воспроизведении, когда звук играет в фоне.</p>'],
+    ['Дети', '<p>Приложение не предназначено для детей младше 13 лет, и разработчик не собирает ничьих персональных данных.</p>'],
+    ['Изменения и контакты', `<p>При изменении этой политики дата в начале страницы будет обновлена. Вопросы: ${mail}</p>`],
+  ]},
+  ur: { name: 'اردو', dir: 'rtl', title: 'رازداری کی پالیسی', meta: '“میڈا” ایپ · آخری اپ ڈیٹ: 29 نومبر 2026', note: 'یہ ترجمہ صرف سہولت کے لیے ہے؛ کسی فرق کی صورت میں انگریزی نسخہ معتبر ہوگا۔', s: [
+    ['خلاصہ', '<p>میڈا آپ کے آلے کی ویڈیو اور آڈیو فائلوں کے لیے پلیئر اور لائبریری ہے۔ اس کے لیے اکاؤنٹ کی ضرورت نہیں، کوئی اشتہار نہیں، اور کوئی تجزیاتی یا ٹریکنگ ٹول استعمال نہیں ہوتا۔ آپ کی فائلیں اور ترتیبات آپ کے آلے پر رہتی ہیں اور کبھی ڈویلپر کو نہیں بھیجی جاتیں۔</p>'],
+    ['آپ کی فائلوں تک رسائی', '<p>ایپ آپ کی فائلیں دکھانے، ترتیب دینے اور چلانے کے لیے ویڈیو اور آڈیو (iPhone پر فوٹو لائبریری) تک رسائی کی اجازت مانگتی ہے۔ فائلیں صرف آپ کے آلے پر پڑھی جاتی ہیں۔ ترمیم اور تبدیلی (کاٹنا، حصہ حذف کرنا، آواز بند کرنا، فارمیٹ بدلنا) آپ کے آلے پر ہوتی ہے، اور نئی فائلیں آپ کے آلے کے “میڈا” فولڈر میں محفوظ ہوتی ہیں۔ آپ اجازت مسترد کر سکتے ہیں یا آلے کی ترتیبات سے ہٹا سکتے ہیں۔</p><p>Android پر آپ چاہیں تو “میڈیا کا نظم کریں” کی اجازت دے سکتے ہیں، تاکہ آپ کی منتخب فائل حذف کرتے وقت ہر بار سسٹم کی تصدیق نہ مانگی جائے۔ ایپ آپ کے کہے بغیر کبھی کچھ حذف نہیں کرتی۔</p>'],
+    ['آپ کے آلے پر محفوظ ڈیٹا', '<p>ایپ صرف آپ کے آلے پر محفوظ کرتی ہے: آپ کی ترتیبات (زبان، تھیم اور ترتیب)، آپ کے فولڈر، ہر فائل میں آپ کہاں رکے تھے، حال ہی میں کھولی گئی فائلیں، اور فائلوں کے تھمب نیل۔ یہ ڈیٹا آپ کے آلے سے باہر نہیں جاتا اور ایپ ہٹانے پر مٹ جاتا ہے۔</p>'],
+    ['نیٹ ورک اور دوسرے آلات', `<ul><li><strong>ٹی وی پر کاسٹ:</strong> Chromecast یا AirPlay منتخب کرنے پر ایپ آپ کے مقامی نیٹ ورک میں آلات تلاش کرتی ہے اور آپ کی منتخب ویڈیو صرف آپ کے منتخب آلے پر بھیجتی ہے۔</li><li><strong>شیئر:</strong> “شیئر” دبانے پر آپ کے سسٹم کی شیئر شیٹ کھلتی ہے، اور فائل یا متن صرف آپ کی منتخب ایپ تک جاتا ہے۔</li><li><strong>اسٹور لنکس:</strong> “ہماری ایپس” میں ٹیپ کرنے پر App Store یا Google Play کے صفحات کھلتے ہیں، جن پر ${a(APPLE, 'Apple')} اور ${a(GOOGLE, 'Google')} کی رازداری کی پالیسیاں لاگو ہوتی ہیں۔</li></ul><p>اس کے علاوہ ایپ آف لائن کام کرتی ہے۔</p>`],
+    ['دیگر اجازتیں', '<p>Android پر ایپ صرف ویڈیو دیکھتے وقت اسکرین کی چمک کنٹرول کرنے کے لیے سسٹم کی ترتیبات بدلنے کی اجازت مانگ سکتی ہے، اور پس منظر میں آڈیو چلنے پر پلے بیک کی اطلاع دکھاتی ہے۔</p>'],
+    ['بچے', '<p>یہ ایپ 13 سال سے کم عمر بچوں کے لیے نہیں ہے، اور ڈویلپر کسی بھی صارف کا ذاتی ڈیٹا جمع نہیں کرتا۔</p>'],
+    ['تبدیلیاں اور رابطہ', `<p>اگر یہ پالیسی بدلی تو اس صفحے کے اوپر کی تاریخ اپ ڈیٹ ہو جائے گی۔ کسی سوال کے لیے: ${mail}</p>`],
+  ]},
+  id: { name: 'Bahasa Indonesia', dir: 'ltr', title: 'Kebijakan Privasi', meta: 'Aplikasi “Meda” · Terakhir diperbarui: 29 November 2026', note: 'Terjemahan ini hanya untuk kemudahan; jika ada perbedaan, versi bahasa Inggris yang berlaku.', s: [
+    ['Ringkasnya', '<p>Meda adalah pemutar dan pustaka untuk file video dan audio di perangkat Anda. Tidak perlu akun, tidak ada iklan, dan tidak memakai alat analitik atau pelacakan. File dan pengaturan Anda tetap di perangkat dan tidak pernah dikirim ke pengembang.</p>'],
+    ['Akses ke file Anda', '<p>Aplikasi meminta akses ke video dan audio (dan pustaka foto di iPhone) untuk menampilkan, mengatur, dan memutar file Anda. File hanya dibaca di perangkat Anda. Pengeditan dan konversi (memotong, menghapus bagian, membisukan, mengubah format) dilakukan di perangkat, dan file baru disimpan di folder “Meda” di perangkat Anda. Anda dapat menolak izin atau mencabutnya di pengaturan perangkat.</p><p>Di Android, Anda dapat memilih memberikan izin “Kelola media” agar file yang Anda pilih untuk dihapus terhapus tanpa konfirmasi sistem setiap kali. Aplikasi tidak pernah menghapus apa pun tanpa permintaan Anda.</p>'],
+    ['Data yang disimpan di perangkat Anda', '<p>Aplikasi hanya menyimpan di perangkat Anda: pengaturan (bahasa, tema, dan tata letak), folder Anda, posisi terakhir di setiap file, file yang baru dibuka, dan thumbnail file. Data ini tidak pernah meninggalkan perangkat dan terhapus saat aplikasi dicopot.</p>'],
+    ['Jaringan dan perangkat lain', `<ul><li><strong>Transmisi ke TV:</strong> saat Anda memilih Chromecast atau AirPlay, aplikasi mencari perangkat di jaringan lokal dan hanya mengirim video pilihan Anda ke perangkat yang Anda pilih.</li><li><strong>Berbagi:</strong> mengetuk “Bagikan” membuka lembar berbagi sistem, dan file atau teks hanya dikirim ke aplikasi yang Anda pilih.</li><li><strong>Tautan toko:</strong> di “Aplikasi kami”, halaman App Store atau Google Play terbuka saat Anda mengetuknya, sesuai kebijakan privasi ${a(APPLE, 'Apple')} dan ${a(GOOGLE, 'Google')}.</li></ul><p>Selain itu, aplikasi bekerja secara offline.</p>`],
+    ['Izin lainnya', '<p>Di Android, aplikasi dapat meminta izin mengubah pengaturan sistem hanya untuk mengatur kecerahan layar saat Anda menonton video, dan menampilkan notifikasi pemutaran saat audio diputar di latar belakang.</p>'],
+    ['Anak-anak', '<p>Aplikasi ini tidak ditujukan untuk anak di bawah 13 tahun, dan pengembang tidak mengumpulkan data pribadi siapa pun.</p>'],
+    ['Perubahan dan kontak', `<p>Jika kebijakan ini berubah, tanggal di bagian atas halaman ini akan diperbarui. Pertanyaan: ${mail}</p>`],
+  ]},
+  de: { name: 'Deutsch', dir: 'ltr', title: 'Datenschutzerklärung', meta: 'App „Meda“ · Zuletzt aktualisiert: 29. November 2026', note: 'Diese Übersetzung dient nur der Orientierung; bei Abweichungen gilt die englische Fassung.', s: [
+    ['Kurz gesagt', '<p>Meda ist ein Player und eine Bibliothek für die Video- und Audiodateien auf deinem Gerät. Es braucht kein Konto, zeigt keine Werbung und nutzt keine Analyse- oder Tracking-Tools. Deine Dateien und Einstellungen bleiben auf deinem Gerät und werden nie an den Entwickler gesendet.</p>'],
+    ['Zugriff auf deine Dateien', '<p>Die App fragt nach Zugriff auf Videos und Audio (und auf iPhone auf die Fotomediathek), um deine Dateien anzuzeigen, zu ordnen und abzuspielen. Dateien werden nur auf deinem Gerät gelesen. Bearbeiten und Umwandeln (Schneiden, Teil löschen, Stummschalten, Format ändern) geschieht auf deinem Gerät, und neue Dateien werden im Ordner „Meda“ auf deinem Gerät gespeichert. Du kannst die Berechtigung ablehnen oder in den Geräteeinstellungen entziehen.</p><p>Unter Android kannst du optional „Medien verwalten“ erlauben, damit eine Datei, die du löschen möchtest, ohne jedes Mal nachzufragen entfernt wird. Die App löscht nie etwas ohne deine Anweisung.</p>'],
+    ['Auf deinem Gerät gespeicherte Daten', '<p>Die App speichert nur auf deinem Gerät: deine Einstellungen (Sprache, Design und Ansicht), deine Ordner, wo du in jeder Datei aufgehört hast, zuletzt geöffnete Dateien und Vorschaubilder. Diese Daten verlassen dein Gerät nie und werden beim Deinstallieren gelöscht.</p>'],
+    ['Netzwerk und andere Geräte', `<ul><li><strong>Auf den Fernseher streamen:</strong> Wenn du Chromecast oder AirPlay wählst, sucht die App Geräte in deinem lokalen Netzwerk und sendet das gewählte Video nur an das ausgewählte Gerät.</li><li><strong>Teilen:</strong> „Teilen“ öffnet das Teilen-Menü deines Systems, und die Datei oder der Text geht nur an die App, die du auswählst.</li><li><strong>Store-Links:</strong> Unter „Unsere Apps“ öffnen sich die Seiten im App Store oder bei Google Play, wenn du darauf tippst; dafür gelten die Datenschutzerklärungen von ${a(APPLE, 'Apple')} und ${a(GOOGLE, 'Google')}.</li></ul><p>Ansonsten funktioniert die App offline.</p>`],
+    ['Weitere Berechtigungen', '<p>Unter Android kann die App darum bitten, Systemeinstellungen zu ändern, nur um die Bildschirmhelligkeit beim Ansehen eines Videos zu steuern, und sie zeigt eine Wiedergabe-Benachrichtigung, während Audio im Hintergrund läuft.</p>'],
+    ['Kinder', '<p>Die App richtet sich nicht an Kinder unter 13 Jahren, und der Entwickler erhebt von niemandem personenbezogene Daten.</p>'],
+    ['Änderungen und Kontakt', `<p>Wenn sich diese Erklärung ändert, wird das Datum oben auf dieser Seite aktualisiert. Fragen: ${mail}</p>`],
+  ]},
+  ja: { name: '日本語', dir: 'ltr', title: 'プライバシーポリシー', meta: '「Meda」アプリ · 最終更新日：2026年11月29日', note: 'この翻訳は参考用です。内容に相違がある場合は英語版が優先されます。', s: [
+    ['概要', '<p>Meda は、端末内の動画・音声ファイルのためのプレーヤー兼ライブラリです。アカウント不要で、広告は表示せず、分析ツールやトラッキングツールも使用しません。ファイルと設定は端末内にとどまり、開発者に送信されることはありません。</p>'],
+    ['ファイルへのアクセス', '<p>ファイルを表示・整理・再生するため、動画と音声（iPhone では写真ライブラリ）へのアクセスを求めます。ファイルは端末内でのみ読み込まれます。編集・変換（カット、一部削除、ミュート、形式の変更）は端末内で行われ、新しいファイルは端末の「Meda」フォルダに保存されます。許可は拒否したり、端末の設定から取り消したりできます。</p><p>Android では、任意で「メディアの管理」を許可すると、削除を選んだファイルが毎回システムの確認なしで削除されます。アプリがあなたの指示なしに何かを削除することはありません。</p>'],
+    ['端末に保存されるデータ', '<p>アプリが端末内にのみ保存するもの：設定（言語・外観・表示形式）、フォルダ、各ファイルの再生位置、最近開いたファイル、ファイルのサムネイル。これらのデータが端末の外に出ることはなく、アプリを削除すると消去されます。</p>'],
+    ['ネットワークと他の機器', `<ul><li><strong>テレビへのキャスト：</strong>Chromecast や AirPlay を選ぶと、ローカルネットワーク内の機器を探し、選んだ動画を指定した機器にのみ送ります。</li><li><strong>共有：</strong>「共有」をタップするとシステムの共有シートが開き、ファイルやテキストは選んだアプリにのみ送られます。</li><li><strong>ストアへのリンク：</strong>「私たちのアプリ」でタップすると App Store または Google Play のページが開き、${a(APPLE, 'Apple')} と ${a(GOOGLE, 'Google')} のプライバシーポリシーが適用されます。</li></ul><p>それ以外はオフラインで動作します。</p>`],
+    ['その他の権限', '<p>Android では、動画視聴中の画面の明るさを調整するためだけにシステム設定の変更許可を求めることがあり、バックグラウンドで音声を再生している間は再生通知を表示します。</p>'],
+    ['お子さま', '<p>本アプリは13歳未満のお子さまを対象としておらず、開発者はどなたの個人データも収集しません。</p>'],
+    ['変更とお問い合わせ', `<p>本ポリシーを変更した場合は、このページ上部の日付を更新します。お問い合わせ：${mail}</p>`],
+  ]},
+  tr: { name: 'Türkçe', dir: 'ltr', title: 'Gizlilik Politikası', meta: '“Meda” uygulaması · Son güncelleme: 29 Kasım 2026', note: 'Bu çeviri yalnızca kolaylık içindir; farklılık durumunda İngilizce sürüm geçerlidir.', s: [
+    ['Kısaca', '<p>Meda, cihazınızdaki video ve ses dosyaları için bir oynatıcı ve kitaplıktır. Hesap gerektirmez, reklam göstermez ve analiz ya da izleme araçları kullanmaz. Dosyalarınız ve ayarlarınız cihazınızda kalır ve geliştiriciye asla gönderilmez.</p>'],
+    ['Dosyalarınıza erişim', '<p>Uygulama, dosyalarınızı göstermek, düzenlemek ve oynatmak için video ve sese (iPhone’da fotoğraf arşivine) erişim izni ister. Dosyalar yalnızca cihazınızda okunur. Düzenleme ve dönüştürme (kesme, bölüm silme, sessize alma, biçim değiştirme) cihazınızda yapılır ve yeni dosyalar cihazınızdaki “Meda” klasörüne kaydedilir. İzni reddedebilir veya cihaz ayarlarından kaldırabilirsiniz.</p><p>Android’de isterseniz “Medyayı yönet” izni vererek silmeyi seçtiğiniz bir dosyanın her seferinde sistem onayı olmadan silinmesini sağlayabilirsiniz. Uygulama sizin isteğiniz olmadan hiçbir şeyi silmez.</p>'],
+    ['Cihazınızda saklanan veriler', '<p>Uygulama yalnızca cihazınızda şunları saklar: ayarlarınız (dil, tema ve görünüm), klasörleriniz, her dosyada kaldığınız yer, son açtığınız dosyalar ve dosya küçük resimleri. Bu veriler cihazınızdan hiç çıkmaz ve uygulama kaldırıldığında silinir.</p>'],
+    ['Ağ ve diğer cihazlar', `<ul><li><strong>TV’ye yayın:</strong> Chromecast veya AirPlay’i seçtiğinizde uygulama yerel ağınızda cihaz arar ve seçtiğiniz videoyu yalnızca belirttiğiniz cihaza gönderir.</li><li><strong>Paylaşma:</strong> “Paylaş”a dokunmak sistemin paylaşım sayfasını açar; dosya veya metin yalnızca seçtiğiniz uygulamaya gider.</li><li><strong>Mağaza bağlantıları:</strong> “Uygulamalarımız” bölümünde dokunduğunuzda App Store veya Google Play sayfaları açılır; ${a(APPLE, 'Apple')} ve ${a(GOOGLE, 'Google')} gizlilik politikaları geçerlidir.</li></ul><p>Bunun dışında uygulama çevrimdışı çalışır.</p>`],
+    ['Diğer izinler', '<p>Android’de uygulama, yalnızca video izlerken ekran parlaklığını ayarlamak için sistem ayarlarını değiştirme izni isteyebilir ve arka planda ses çalarken bir oynatma bildirimi gösterir.</p>'],
+    ['Çocuklar', '<p>Uygulama 13 yaşından küçük çocuklara yönelik değildir ve geliştirici kimseden kişisel veri toplamaz.</p>'],
+    ['Değişiklikler ve iletişim', `<p>Bu politika değişirse, bu sayfanın üstündeki tarih güncellenir. Sorularınız için: ${mail}</p>`],
+  ]},
+  fa: { name: 'فارسی', dir: 'rtl', title: 'سیاست حریم خصوصی', meta: 'برنامه «میدا» · آخرین به‌روزرسانی: ۲۹ نوامبر ۲۰۲۶', note: 'این ترجمه فقط برای راحتی است؛ در صورت اختلاف، نسخه انگلیسی ملاک است.', s: [
+    ['به‌طور خلاصه', '<p>میدا پخش‌کننده و کتابخانه‌ای برای فایل‌های ویدیو و صدای دستگاه شماست. به حساب کاربری نیاز ندارد، تبلیغ نشان نمی‌دهد و از هیچ ابزار تحلیل یا ردیابی استفاده نمی‌کند. فایل‌ها و تنظیمات شما روی دستگاهتان می‌ماند و هرگز برای توسعه‌دهنده فرستاده نمی‌شود.</p>'],
+    ['دسترسی به فایل‌های شما', '<p>برنامه برای نمایش، مرتب‌سازی و پخش فایل‌هایتان اجازه دسترسی به ویدیو و صدا (و در iPhone به کتابخانه عکس) را می‌خواهد. فایل‌ها فقط روی دستگاه شما خوانده می‌شوند. ویرایش و تبدیل (برش، حذف بخش، بی‌صدا کردن، تغییر قالب) روی دستگاه انجام می‌شود و فایل‌های جدید در پوشه «میدا» روی دستگاه ذخیره می‌شوند. می‌توانید اجازه را رد کنید یا از تنظیمات دستگاه لغو کنید.</p><p>در Android می‌توانید در صورت تمایل مجوز «مدیریت رسانه» را بدهید تا فایلی که برای حذف انتخاب می‌کنید بدون پیام تأیید سیستم در هر بار حذف شود. برنامه هرگز بدون درخواست شما چیزی را حذف نمی‌کند.</p>'],
+    ['داده‌های ذخیره‌شده روی دستگاه شما', '<p>برنامه فقط روی دستگاه شما ذخیره می‌کند: تنظیمات (زبان، ظاهر و نحوه نمایش)، پوشه‌هایتان، جایی که در هر فایل متوقف شده‌اید، فایل‌هایی که اخیراً باز کرده‌اید و تصاویر کوچک فایل‌ها. این داده‌ها هرگز از دستگاه شما خارج نمی‌شوند و با حذف برنامه پاک می‌شوند.</p>'],
+    ['شبکه و دستگاه‌های دیگر', `<ul><li><strong>پخش روی تلویزیون:</strong> وقتی Chromecast یا AirPlay را انتخاب می‌کنید، برنامه دستگاه‌ها را در شبکه محلی شما جست‌وجو می‌کند و ویدیوی انتخابی را فقط به دستگاهی که مشخص کرده‌اید می‌فرستد.</li><li><strong>اشتراک‌گذاری:</strong> زدن «اشتراک‌گذاری» صفحه اشتراک سیستم را باز می‌کند و فایل یا متن فقط به برنامه‌ای که انتخاب می‌کنید می‌رسد.</li><li><strong>پیوند فروشگاه‌ها:</strong> در «برنامه‌های ما» با زدن روی آن‌ها صفحه‌های App Store یا Google Play باز می‌شوند و سیاست‌های حریم خصوصی ${a(APPLE, 'Apple')} و ${a(GOOGLE, 'Google')} بر آن‌ها حاکم است.</li></ul><p>به‌جز این‌ها برنامه بدون اینترنت کار می‌کند.</p>`],
+    ['مجوزهای دیگر', '<p>در Android ممکن است برنامه فقط برای کنترل روشنایی صفحه هنگام تماشای ویدیو اجازه تغییر تنظیمات سیستم را بخواهد، و هنگام پخش صدا در پس‌زمینه اعلان پخش نشان می‌دهد.</p>'],
+    ['کودکان', '<p>این برنامه برای کودکان زیر ۱۳ سال نیست و توسعه‌دهنده هیچ داده شخصی از هیچ کاربری جمع‌آوری نمی‌کند.</p>'],
+    ['تغییرات و تماس', `<p>اگر این سیاست تغییر کند، تاریخ بالای این صفحه به‌روز می‌شود. برای هر پرسش: ${mail}</p>`],
+  ]},
+  bn: { name: 'বাংলা', dir: 'ltr', title: 'গোপনীয়তা নীতি', meta: '“Meda” অ্যাপ · সর্বশেষ হালনাগাদ: ২৯ নভেম্বর ২০২৬', note: 'এই অনুবাদ কেবল সুবিধার জন্য; কোনো পার্থক্য থাকলে ইংরেজি সংস্করণ প্রযোজ্য।', s: [
+    ['সংক্ষেপে', '<p>Meda আপনার ডিভাইসের ভিডিও ও অডিও ফাইলের জন্য একটি প্লেয়ার ও লাইব্রেরি। কোনো অ্যাকাউন্ট লাগে না, কোনো বিজ্ঞাপন নেই, এবং কোনো বিশ্লেষণ বা ট্র্যাকিং টুল ব্যবহার করা হয় না। আপনার ফাইল ও সেটিংস আপনার ডিভাইসেই থাকে এবং কখনো ডেভেলপারের কাছে পাঠানো হয় না।</p>'],
+    ['আপনার ফাইলে প্রবেশাধিকার', '<p>আপনার ফাইল দেখানো, সাজানো ও চালানোর জন্য অ্যাপটি ভিডিও ও অডিও (iPhone-এ ফটো লাইব্রেরি) ব্যবহারের অনুমতি চায়। ফাইলগুলো কেবল আপনার ডিভাইসেই পড়া হয়। সম্পাদনা ও রূপান্তর (কাটা, অংশ মুছে ফেলা, শব্দ বন্ধ করা, ফরম্যাট বদলানো) আপনার ডিভাইসেই হয়, এবং নতুন ফাইল আপনার ডিভাইসের “Meda” ফোল্ডারে সংরক্ষিত হয়। আপনি অনুমতি না দিতে পারেন বা ডিভাইসের সেটিংস থেকে তুলে নিতে পারেন।</p><p>Android-এ চাইলে আপনি “মিডিয়া পরিচালনা” অনুমতি দিতে পারেন, যাতে আপনার বেছে নেওয়া ফাইল মুছতে প্রতিবার সিস্টেমের নিশ্চিতকরণ না লাগে। আপনার অনুরোধ ছাড়া অ্যাপটি কখনো কিছু মুছে না।</p>'],
+    ['আপনার ডিভাইসে সংরক্ষিত তথ্য', '<p>অ্যাপটি কেবল আপনার ডিভাইসে সংরক্ষণ করে: আপনার সেটিংস (ভাষা, থিম ও বিন্যাস), আপনার ফোল্ডার, প্রতিটি ফাইলে আপনি কোথায় থেমেছিলেন, সম্প্রতি খোলা ফাইল এবং ফাইলের থাম্বনেইল। এই তথ্য কখনো আপনার ডিভাইসের বাইরে যায় না এবং অ্যাপ মুছলে মুছে যায়।</p>'],
+    ['নেটওয়ার্ক ও অন্যান্য ডিভাইস', `<ul><li><strong>টিভিতে কাস্ট:</strong> Chromecast বা AirPlay বেছে নিলে অ্যাপটি আপনার লোকাল নেটওয়ার্কে ডিভাইস খোঁজে এবং আপনার বেছে নেওয়া ভিডিও কেবল আপনার নির্বাচিত ডিভাইসে পাঠায়।</li><li><strong>শেয়ার:</strong> “শেয়ার” চাপলে আপনার সিস্টেমের শেয়ার শিট খোলে, এবং ফাইল বা লেখা কেবল আপনার বেছে নেওয়া অ্যাপে যায়।</li><li><strong>স্টোর লিংক:</strong> “আমাদের অ্যাপ”-এ ট্যাপ করলে App Store বা Google Play-এর পাতা খোলে, যেখানে ${a(APPLE, 'Apple')} ও ${a(GOOGLE, 'Google')}-এর গোপনীয়তা নীতি প্রযোজ্য।</li></ul><p>এছাড়া অ্যাপটি অফলাইনে কাজ করে।</p>`],
+    ['অন্যান্য অনুমতি', '<p>Android-এ অ্যাপটি কেবল ভিডিও দেখার সময় স্ক্রিনের উজ্জ্বলতা নিয়ন্ত্রণের জন্য সিস্টেম সেটিংস বদলানোর অনুমতি চাইতে পারে, এবং পটভূমিতে অডিও চলার সময় প্লেব্যাক নোটিফিকেশন দেখায়।</p>'],
+    ['শিশু', '<p>অ্যাপটি ১৩ বছরের কম বয়সী শিশুদের জন্য নয়, এবং ডেভেলপার কারো ব্যক্তিগত তথ্য সংগ্রহ করে না।</p>'],
+    ['পরিবর্তন ও যোগাযোগ', `<p>এই নীতি বদলালে এই পাতার শীর্ষের তারিখ হালনাগাদ করা হবে। যেকোনো প্রশ্নে: ${mail}</p>`],
+  ]},
+};
+
+const order = ['ar', 'en', 'zh', 'hi', 'es', 'fr', 'pt', 'ru', 'ur', 'id', 'de', 'ja', 'tr', 'fa', 'bn'];
+
+function pick() {
+  const hash = location.hash.slice(1);
+  if (L[hash]) return hash;
+  for (const want of navigator.languages || [navigator.language || '']) {
+    const code = (want || '').toLowerCase().split('-')[0];
+    if (L[code]) return code;
+  }
+  return 'en';
+}
+
+function show(code) {
+  const lang = L[code];
+  document.documentElement.lang = code;
+  document.documentElement.dir = lang.dir;
+  document.title = `${lang.title} · Meda`;
+  document.getElementById('title').textContent = lang.title;
+  document.getElementById('meta').textContent = lang.meta;
+  document.getElementById('note').textContent = lang.note || '';
+  document.getElementById('content').innerHTML = lang.s
+    .map(([h, body]) => `<section class="card"><h2>${h}</h2>${body}</section>`)
+    .join('');
+  for (const link of document.querySelectorAll('#langs a')) {
+    link.setAttribute('aria-current', link.dataset.code === code ? 'true' : 'false');
+  }
+}
+
+document.getElementById('langs').innerHTML = order
+  .map((c) => `<a href="#${c}" data-code="${c}" lang="${c}" dir="${L[c].dir}">${L[c].name}</a>`)
+  .join('');
+window.addEventListener('hashchange', () => show(pick()));
+show(pick());
+</script>
+</body>
+</html>
